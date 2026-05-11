@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+.python-version
+
+# AI / ML model weights and runtime outputs (host on HF / Releases, not git)
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+sd15_diffusers_local/
+lora_output/
+lora_logs/
+lora_dataset/
+
+# Generated samples and training datasets (not redistributable)
+Outputs/
+dataset_raw_32/
+
+# Third-party asset packs (commercial — do not redistribute)
+AssetPacks/Pixel Art Top Down - Village*/
+
+# Editor / IDE local state
+.claude/settings.local.json
+.vs/
+.idea/
+*.swp
+
+# OS
+Thumbs.db
+.DS_Store
